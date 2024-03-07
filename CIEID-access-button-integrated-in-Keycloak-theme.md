@@ -1,0 +1,1 @@
+Reference https://github.com/nicolabeghin/keycloak-spid-provider-configuration-client/wiki/SPID-access-button-integrated-in-Keycloak-theme where both SPID and CIE buttons have been integrated
